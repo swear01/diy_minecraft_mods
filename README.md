@@ -48,7 +48,7 @@ export JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home
 
 - 每個子資料夾通常對應一個包（spec、解開的資料夾、可選 `.zip`）。  
 - 要給遊戲用時，將資料夾或 zip 放到**遊戲實例**的 `resourcepacks`，或使用 skill 腳本的 `--copy-to` 指到該路徑。  
-- 建置流程見 [`.agents/skills/minecraft-resource-pack-builder/SKILL.md`](.agents/skills/minecraft-resource-pack-builder/SKILL.md)。
+- 建置流程見 [`.agents/skills/minecraft-assets/SKILL.md`](.agents/skills/minecraft-assets/SKILL.md)。
 
 ## 版控注意
 
